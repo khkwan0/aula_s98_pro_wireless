@@ -130,3 +130,7 @@ Input Monitoring is required for key remaps and macros. Processing stays in memo
 | `www/` | Marketing site deployed to [nitroxstudios.com/aula/](https://nitroxstudios.com/aula/) |
 
 USB report size is 64 bytes. The LCD interface is usage page `0xFF68`, 240×135, RGB565, 120 frames max unless `--force` is passed on the CLI.
+
+## Licence
+
+[MIT](LICENSE). AULA and S98 Pro are trademarks of their owner. The names are used here only to say which keyboard this works with.
