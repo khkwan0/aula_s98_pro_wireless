@@ -101,4 +101,4 @@ git push mala main
 
 The site points at the published GitHub Release binary:
 
-`https://github.com/khkwan0/aula_s98_pro_wireless/releases/download/v1.0.0/AULA.S98.Pro.dmg`
+`https://github.com/khkwan0/aula_s98_pro_wireless/releases/download/v1.0.1/AULA.S98.Pro.dmg`
